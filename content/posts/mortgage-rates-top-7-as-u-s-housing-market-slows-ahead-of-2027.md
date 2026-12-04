@@ -12,6 +12,8 @@ image: /images/mortgage-rates-housing-market-outlook-2027.jpg
 
 The average 30-year fixed mortgage rate reached approximately 7.4% in November before easing to 7.21% on November 25, according to Freddie Mac.
 
+Text Phil Kruse at 407-782-8276 or [Contact Him Here](https://iamphilkruse.com/connect-with-me/)
+
 ## Key Takeaways
 
 - **Mortgage rates remain elevated:** The 30-year fixed mortgage rate averaged 7.21% as of November 25, 2026.
@@ -19,6 +21,8 @@ The average 30-year fixed mortgage rate reached approximately 7.4% in November b
 - **Buyers face affordability challenges:** Higher borrowing costs continue to reduce purchasing power.
 - **Sellers are offering incentives:** Nearly 45% of home sales in August involved seller concessions.
 - **2027 slowdown expected:** The Mortgage Bankers Association forecasts a 5% decline in mortgage origination volume.
+
+Text Phil Kruse at 407-782-8276 or [Contact Him Here](https://iamphilkruse.com/connect-with-me/)
 
 ## Higher Mortgage Rates Keep Buyers and Sellers on the Sidelines
 
@@ -77,4 +81,6 @@ As 2027 approaches, monitoring mortgage rates, home prices, and local housing co
 
 Homebuyers and sellers can monitor mortgage rate trends through [Freddie Mac](https://www.freddiemac.com/pmms) and explore housing market updates from [Redfin](https://www.redfin.com/news/).
 
-**Will mortgage rates finally fall below 7% in 2027? Share your predictions in the comments!**
+**Will mortgage rates finally fall below 7% in 2027?** 
+
+Text Phil Kruse at 407-782-8276 or [Contact Him Here](https://iamphilkruse.com/connect-with-me/)
